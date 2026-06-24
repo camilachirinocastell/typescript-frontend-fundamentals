@@ -1,0 +1,21 @@
+# Archivos generados automáticamente por TypeScript
+*.js.map
+*.d.ts
+
+# Dependencias de Node (se regeneran con npm install)
+node_modules/
+
+# Variables de entorno — NUNCA subir al repositorio
+.env
+.env.local
+.env.development
+.env.production
+
+# Archivos del sistema operativo
+# Mac
+.DS_Store
+# Windows          
+Thumbs.db          
+
+# Carpeta de VS Code (opcional, depende del equipo)
+.vscode/
